@@ -1,0 +1,6 @@
+{
+  "name": "Shop KZ",
+  "description": "Plataforma SaaS moderna focada em Angola para criar lojas virtuais profissionais integradas com WhatsApp em menos de 1 minuto usando Inteligência Artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
